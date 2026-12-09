@@ -1,5 +1,9 @@
 # Antigravity Windows No-TUN Launcher
 
+> [!NOTE]
+> **更新提示（2026-12-08）**：Google Antigravity **`v2.39.0+`** 已官方修复 Windows / macOS 登录与后端请求忽略操作系统代理设置的问题。如果你已升级至 `v2.39.0+` 且开启了系统代理，**不再需要本启动器**（已安装用户可执行 `.\uninstall.ps1 -KeepCdpFlag` 一键还原官方快捷方式）。  
+> 本仓库仍适用于 `v2.39.0` 之前版本、不想开启全局系统代理仅希望 Antigravity 单独走代理、或需要独立 `NO_PROXY` 隔离的场景。
+
 Google Antigravity 2.x 的 **Windows 免 TUN、零侵入、跨更新持久生效** 无黑窗启动器。
 
 无需开启全局 TUN，无需向安装目录复制 `version.dll` 劫持文件，不修改 `app.asar` 与程序签名，默认兼容 [船板 Antigravity 主题补丁 v6.0.0+](https://github.com/Anarcadia/chuanban-antigravity-theme-patch)（自动携带 `--remote-debugging-port=0`）。
